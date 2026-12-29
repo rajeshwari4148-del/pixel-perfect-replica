@@ -31,6 +31,8 @@ use the editor.
 
 ## Linting
 
+- Keep the original self-contained ShopEase HTML in public/shopease.html and open it directly from the home route, so the downloadable vanilla-JavaScript store and browser cart persistence stay unchanged.
+
 The `lint` script runs Oxlint with the rules in `oxlint.config.ts`.
 Run it after changing code and fix each finding in the code: do not disable a
 rule, add an ignore or add a cast. Fix type errors first.
